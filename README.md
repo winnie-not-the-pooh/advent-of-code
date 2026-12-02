@@ -1,2 +1,2 @@
-# advent-of-code-cpp
-C++ solutions for the 🎄 Advent of Code 🎄 programming puzzles - http://adventofcode.com/
+# advent-of-code
+My solutions for the 🎄 Advent of Code 🎄 programming puzzles - http://adventofcode.com/
